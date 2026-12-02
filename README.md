@@ -27,7 +27,7 @@
         Lately, been playing around
         with an Arduino UNO R3 and a
         Raspberry Pi Zero, learning
-        Python, C#, C++ and Linux.
+        Python, C++ and Linux.
       </p>
     </td>
   </tr>
